@@ -1,0 +1,21 @@
+// Lendo a entrada do exercício
+const fs = require("fs");
+const input = fs.readFileSync(0, "utf8");
+
+let A = parseFloat(input.split(" ")[0])
+let B = parseFloat(input.split(" ")[1])
+
+// Seu código vai aqui
+let media = ((A + B) / 2);
+
+// Verifica a situação do aluno
+
+if (media >= 7) {
+    console.log("Aprovado")
+} 
+if (media >= 4 && media < 7) {
+    console.log("Recuperacao")
+} 
+if (media < 4) {
+    console.log("Reprovado")
+}
