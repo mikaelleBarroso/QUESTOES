@@ -1,2 +1,2 @@
-# quet-es_NEPS_ACADEMY
-questões resolvidas no neps academy.
+# quetoes_NEPS_ACADEMY
+Questoes resolvidas no neps academy, atividade da disciplina de Introducao a Computacao.
